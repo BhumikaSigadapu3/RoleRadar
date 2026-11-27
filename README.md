@@ -23,3 +23,13 @@ Given a resume, the web app narrows and orders candidate jobs in stages:
 - **Semantic ranking** scores the remaining jobs by similarity between the resume and each job's text, using sentence embeddings (MiniLM) compared at the word, phrase, and requirements level, with an optional cross-encoder re-ranking pass and an optional LLM-based bad-match screen.
 
 - Additional statistical filters (seniority gap, technology-category overlap, outlier detection) remove jobs that pass the semantic score but don't actually fit the resume.
+
+
+---
+
+## Author
+
+**Bhumika Sigadapu**
+
+- GitHub: https://github.com/BhumikaSigadapu3
+- Project Repository: https://github.com/BhumikaSigadapu3/RoleRadar.git
